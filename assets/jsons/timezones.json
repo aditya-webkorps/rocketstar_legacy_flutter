@@ -1,0 +1,2124 @@
+{
+    "timezones": [
+        {
+            "1": 2,
+            "AD": "AE",
+            "Europe/Andorra": "Asia/Dubai"
+        },
+        {
+            "1": 3,
+            "AD": "AF",
+            "Europe/Andorra": "Asia/Kabul"
+        },
+        {
+            "1": 4,
+            "AD": "AG",
+            "Europe/Andorra": "America/Antigua"
+        },
+        {
+            "1": 5,
+            "AD": "AI",
+            "Europe/Andorra": "America/Anguilla"
+        },
+        {
+            "1": 6,
+            "AD": "AL",
+            "Europe/Andorra": "Europe/Tirane"
+        },
+        {
+            "1": 7,
+            "AD": "AM",
+            "Europe/Andorra": "Asia/Yerevan"
+        },
+        {
+            "1": 8,
+            "AD": "AO",
+            "Europe/Andorra": "Africa/Luanda"
+        },
+        {
+            "1": 9,
+            "AD": "AQ",
+            "Europe/Andorra": "Antarctica/McMurdo"
+        },
+        {
+            "1": 10,
+            "AD": "AQ",
+            "Europe/Andorra": "Antarctica/Casey"
+        },
+        {
+            "1": 11,
+            "AD": "AQ",
+            "Europe/Andorra": "Antarctica/Davis"
+        },
+        {
+            "1": 12,
+            "AD": "AQ",
+            "Europe/Andorra": "Antarctica/DumontDUrville"
+        },
+        {
+            "1": 13,
+            "AD": "AQ",
+            "Europe/Andorra": "Antarctica/Mawson"
+        },
+        {
+            "1": 14,
+            "AD": "AQ",
+            "Europe/Andorra": "Antarctica/Palmer"
+        },
+        {
+            "1": 15,
+            "AD": "AQ",
+            "Europe/Andorra": "Antarctica/Rothera"
+        },
+        {
+            "1": 16,
+            "AD": "AQ",
+            "Europe/Andorra": "Antarctica/Syowa"
+        },
+        {
+            "1": 17,
+            "AD": "AQ",
+            "Europe/Andorra": "Antarctica/Troll"
+        },
+        {
+            "1": 18,
+            "AD": "AQ",
+            "Europe/Andorra": "Antarctica/Vostok"
+        },
+        {
+            "1": 19,
+            "AD": "AR",
+            "Europe/Andorra": "America/Argentina/Buenos_Aires"
+        },
+        {
+            "1": 20,
+            "AD": "AR",
+            "Europe/Andorra": "America/Argentina/Cordoba"
+        },
+        {
+            "1": 21,
+            "AD": "AR",
+            "Europe/Andorra": "America/Argentina/Salta"
+        },
+        {
+            "1": 22,
+            "AD": "AR",
+            "Europe/Andorra": "America/Argentina/Jujuy"
+        },
+        {
+            "1": 23,
+            "AD": "AR",
+            "Europe/Andorra": "America/Argentina/Tucuman"
+        },
+        {
+            "1": 24,
+            "AD": "AR",
+            "Europe/Andorra": "America/Argentina/Catamarca"
+        },
+        {
+            "1": 25,
+            "AD": "AR",
+            "Europe/Andorra": "America/Argentina/La_Rioja"
+        },
+        {
+            "1": 26,
+            "AD": "AR",
+            "Europe/Andorra": "America/Argentina/San_Juan"
+        },
+        {
+            "1": 27,
+            "AD": "AR",
+            "Europe/Andorra": "America/Argentina/Mendoza"
+        },
+        {
+            "1": 28,
+            "AD": "AR",
+            "Europe/Andorra": "America/Argentina/San_Luis"
+        },
+        {
+            "1": 29,
+            "AD": "AR",
+            "Europe/Andorra": "America/Argentina/Rio_Gallegos"
+        },
+        {
+            "1": 30,
+            "AD": "AR",
+            "Europe/Andorra": "America/Argentina/Ushuaia"
+        },
+        {
+            "1": 31,
+            "AD": "AS",
+            "Europe/Andorra": "Pacific/Pago_Pago"
+        },
+        {
+            "1": 32,
+            "AD": "AT",
+            "Europe/Andorra": "Europe/Vienna"
+        },
+        {
+            "1": 33,
+            "AD": "AU",
+            "Europe/Andorra": "Australia/Lord_Howe"
+        },
+        {
+            "1": 34,
+            "AD": "AU",
+            "Europe/Andorra": "Antarctica/Macquarie"
+        },
+        {
+            "1": 35,
+            "AD": "AU",
+            "Europe/Andorra": "Australia/Hobart"
+        },
+        {
+            "1": 36,
+            "AD": "AU",
+            "Europe/Andorra": "Australia/Currie"
+        },
+        {
+            "1": 37,
+            "AD": "AU",
+            "Europe/Andorra": "Australia/Melbourne"
+        },
+        {
+            "1": 38,
+            "AD": "AU",
+            "Europe/Andorra": "Australia/Sydney"
+        },
+        {
+            "1": 39,
+            "AD": "AU",
+            "Europe/Andorra": "Australia/Broken_Hill"
+        },
+        {
+            "1": 40,
+            "AD": "AU",
+            "Europe/Andorra": "Australia/Brisbane"
+        },
+        {
+            "1": 41,
+            "AD": "AU",
+            "Europe/Andorra": "Australia/Lindeman"
+        },
+        {
+            "1": 42,
+            "AD": "AU",
+            "Europe/Andorra": "Australia/Adelaide"
+        },
+        {
+            "1": 43,
+            "AD": "AU",
+            "Europe/Andorra": "Australia/Darwin"
+        },
+        {
+            "1": 44,
+            "AD": "AU",
+            "Europe/Andorra": "Australia/Perth"
+        },
+        {
+            "1": 45,
+            "AD": "AU",
+            "Europe/Andorra": "Australia/Eucla"
+        },
+        {
+            "1": 46,
+            "AD": "AW",
+            "Europe/Andorra": "America/Aruba"
+        },
+        {
+            "1": 47,
+            "AD": "AX",
+            "Europe/Andorra": "Europe/Mariehamn"
+        },
+        {
+            "1": 48,
+            "AD": "AZ",
+            "Europe/Andorra": "Asia/Baku"
+        },
+        {
+            "1": 49,
+            "AD": "BA",
+            "Europe/Andorra": "Europe/Sarajevo"
+        },
+        {
+            "1": 50,
+            "AD": "BB",
+            "Europe/Andorra": "America/Barbados"
+        },
+        {
+            "1": 51,
+            "AD": "BD",
+            "Europe/Andorra": "Asia/Dhaka"
+        },
+        {
+            "1": 52,
+            "AD": "BE",
+            "Europe/Andorra": "Europe/Brussels"
+        },
+        {
+            "1": 53,
+            "AD": "BF",
+            "Europe/Andorra": "Africa/Ouagadougou"
+        },
+        {
+            "1": 54,
+            "AD": "BG",
+            "Europe/Andorra": "Europe/Sofia"
+        },
+        {
+            "1": 55,
+            "AD": "BH",
+            "Europe/Andorra": "Asia/Bahrain"
+        },
+        {
+            "1": 56,
+            "AD": "BI",
+            "Europe/Andorra": "Africa/Bujumbura"
+        },
+        {
+            "1": 57,
+            "AD": "BJ",
+            "Europe/Andorra": "Africa/Porto-Novo"
+        },
+        {
+            "1": 58,
+            "AD": "BL",
+            "Europe/Andorra": "America/St_Barthelemy"
+        },
+        {
+            "1": 59,
+            "AD": "BM",
+            "Europe/Andorra": "Atlantic/Bermuda"
+        },
+        {
+            "1": 60,
+            "AD": "BN",
+            "Europe/Andorra": "Asia/Brunei"
+        },
+        {
+            "1": 61,
+            "AD": "BO",
+            "Europe/Andorra": "America/La_Paz"
+        },
+        {
+            "1": 62,
+            "AD": "BQ",
+            "Europe/Andorra": "America/Kralendijk"
+        },
+        {
+            "1": 63,
+            "AD": "BR",
+            "Europe/Andorra": "America/Noronha"
+        },
+        {
+            "1": 64,
+            "AD": "BR",
+            "Europe/Andorra": "America/Belem"
+        },
+        {
+            "1": 65,
+            "AD": "BR",
+            "Europe/Andorra": "America/Fortaleza"
+        },
+        {
+            "1": 66,
+            "AD": "BR",
+            "Europe/Andorra": "America/Recife"
+        },
+        {
+            "1": 67,
+            "AD": "BR",
+            "Europe/Andorra": "America/Araguaina"
+        },
+        {
+            "1": 68,
+            "AD": "BR",
+            "Europe/Andorra": "America/Maceio"
+        },
+        {
+            "1": 69,
+            "AD": "BR",
+            "Europe/Andorra": "America/Bahia"
+        },
+        {
+            "1": 70,
+            "AD": "BR",
+            "Europe/Andorra": "America/Sao_Paulo"
+        },
+        {
+            "1": 71,
+            "AD": "BR",
+            "Europe/Andorra": "America/Campo_Grande"
+        },
+        {
+            "1": 72,
+            "AD": "BR",
+            "Europe/Andorra": "America/Cuiaba"
+        },
+        {
+            "1": 73,
+            "AD": "BR",
+            "Europe/Andorra": "America/Santarem"
+        },
+        {
+            "1": 74,
+            "AD": "BR",
+            "Europe/Andorra": "America/Porto_Velho"
+        },
+        {
+            "1": 75,
+            "AD": "BR",
+            "Europe/Andorra": "America/Boa_Vista"
+        },
+        {
+            "1": 76,
+            "AD": "BR",
+            "Europe/Andorra": "America/Manaus"
+        },
+        {
+            "1": 77,
+            "AD": "BR",
+            "Europe/Andorra": "America/Eirunepe"
+        },
+        {
+            "1": 78,
+            "AD": "BR",
+            "Europe/Andorra": "America/Rio_Branco"
+        },
+        {
+            "1": 79,
+            "AD": "BS",
+            "Europe/Andorra": "America/Nassau"
+        },
+        {
+            "1": 80,
+            "AD": "BT",
+            "Europe/Andorra": "Asia/Thimphu"
+        },
+        {
+            "1": 81,
+            "AD": "BW",
+            "Europe/Andorra": "Africa/Gaborone"
+        },
+        {
+            "1": 82,
+            "AD": "BY",
+            "Europe/Andorra": "Europe/Minsk"
+        },
+        {
+            "1": 83,
+            "AD": "BZ",
+            "Europe/Andorra": "America/Belize"
+        },
+        {
+            "1": 84,
+            "AD": "CA",
+            "Europe/Andorra": "America/St_Johns"
+        },
+        {
+            "1": 85,
+            "AD": "CA",
+            "Europe/Andorra": "America/Halifax"
+        },
+        {
+            "1": 86,
+            "AD": "CA",
+            "Europe/Andorra": "America/Glace_Bay"
+        },
+        {
+            "1": 87,
+            "AD": "CA",
+            "Europe/Andorra": "America/Moncton"
+        },
+        {
+            "1": 88,
+            "AD": "CA",
+            "Europe/Andorra": "America/Goose_Bay"
+        },
+        {
+            "1": 89,
+            "AD": "CA",
+            "Europe/Andorra": "America/Blanc-Sablon"
+        },
+        {
+            "1": 90,
+            "AD": "CA",
+            "Europe/Andorra": "America/Toronto"
+        },
+        {
+            "1": 91,
+            "AD": "CA",
+            "Europe/Andorra": "America/Nipigon"
+        },
+        {
+            "1": 92,
+            "AD": "CA",
+            "Europe/Andorra": "America/Thunder_Bay"
+        },
+        {
+            "1": 93,
+            "AD": "CA",
+            "Europe/Andorra": "America/Iqaluit"
+        },
+        {
+            "1": 94,
+            "AD": "CA",
+            "Europe/Andorra": "America/Pangnirtung"
+        },
+        {
+            "1": 95,
+            "AD": "CA",
+            "Europe/Andorra": "America/Atikokan"
+        },
+        {
+            "1": 96,
+            "AD": "CA",
+            "Europe/Andorra": "America/Winnipeg"
+        },
+        {
+            "1": 97,
+            "AD": "CA",
+            "Europe/Andorra": "America/Rainy_River"
+        },
+        {
+            "1": 98,
+            "AD": "CA",
+            "Europe/Andorra": "America/Resolute"
+        },
+        {
+            "1": 99,
+            "AD": "CA",
+            "Europe/Andorra": "America/Rankin_Inlet"
+        },
+        {
+            "1": 100,
+            "AD": "CA",
+            "Europe/Andorra": "America/Regina"
+        },
+        {
+            "1": 101,
+            "AD": "CA",
+            "Europe/Andorra": "America/Swift_Current"
+        },
+        {
+            "1": 102,
+            "AD": "CA",
+            "Europe/Andorra": "America/Edmonton"
+        },
+        {
+            "1": 103,
+            "AD": "CA",
+            "Europe/Andorra": "America/Cambridge_Bay"
+        },
+        {
+            "1": 104,
+            "AD": "CA",
+            "Europe/Andorra": "America/Yellowknife"
+        },
+        {
+            "1": 105,
+            "AD": "CA",
+            "Europe/Andorra": "America/Inuvik"
+        },
+        {
+            "1": 106,
+            "AD": "CA",
+            "Europe/Andorra": "America/Creston"
+        },
+        {
+            "1": 107,
+            "AD": "CA",
+            "Europe/Andorra": "America/Dawson_Creek"
+        },
+        {
+            "1": 108,
+            "AD": "CA",
+            "Europe/Andorra": "America/Fort_Nelson"
+        },
+        {
+            "1": 109,
+            "AD": "CA",
+            "Europe/Andorra": "America/Vancouver"
+        },
+        {
+            "1": 110,
+            "AD": "CA",
+            "Europe/Andorra": "America/Whitehorse"
+        },
+        {
+            "1": 111,
+            "AD": "CA",
+            "Europe/Andorra": "America/Dawson"
+        },
+        {
+            "1": 112,
+            "AD": "CC",
+            "Europe/Andorra": "Indian/Cocos"
+        },
+        {
+            "1": 113,
+            "AD": "CD",
+            "Europe/Andorra": "Africa/Kinshasa"
+        },
+        {
+            "1": 114,
+            "AD": "CD",
+            "Europe/Andorra": "Africa/Lubumbashi"
+        },
+        {
+            "1": 115,
+            "AD": "CF",
+            "Europe/Andorra": "Africa/Bangui"
+        },
+        {
+            "1": 116,
+            "AD": "CG",
+            "Europe/Andorra": "Africa/Brazzaville"
+        },
+        {
+            "1": 117,
+            "AD": "CH",
+            "Europe/Andorra": "Europe/Zurich"
+        },
+        {
+            "1": 118,
+            "AD": "CI",
+            "Europe/Andorra": "Africa/Abidjan"
+        },
+        {
+            "1": 119,
+            "AD": "CK",
+            "Europe/Andorra": "Pacific/Rarotonga"
+        },
+        {
+            "1": 120,
+            "AD": "CL",
+            "Europe/Andorra": "America/Santiago"
+        },
+        {
+            "1": 121,
+            "AD": "CL",
+            "Europe/Andorra": "America/Punta_Arenas"
+        },
+        {
+            "1": 122,
+            "AD": "CL",
+            "Europe/Andorra": "Pacific/Easter"
+        },
+        {
+            "1": 123,
+            "AD": "CM",
+            "Europe/Andorra": "Africa/Douala"
+        },
+        {
+            "1": 124,
+            "AD": "CN",
+            "Europe/Andorra": "Asia/Shanghai"
+        },
+        {
+            "1": 125,
+            "AD": "CN",
+            "Europe/Andorra": "Asia/Urumqi"
+        },
+        {
+            "1": 126,
+            "AD": "CO",
+            "Europe/Andorra": "America/Bogota"
+        },
+        {
+            "1": 127,
+            "AD": "CR",
+            "Europe/Andorra": "America/Costa_Rica"
+        },
+        {
+            "1": 128,
+            "AD": "CU",
+            "Europe/Andorra": "America/Havana"
+        },
+        {
+            "1": 129,
+            "AD": "CV",
+            "Europe/Andorra": "Atlantic/Cape_Verde"
+        },
+        {
+            "1": 130,
+            "AD": "CW",
+            "Europe/Andorra": "America/Curacao"
+        },
+        {
+            "1": 131,
+            "AD": "CX",
+            "Europe/Andorra": "Indian/Christmas"
+        },
+        {
+            "1": 132,
+            "AD": "CY",
+            "Europe/Andorra": "Asia/Nicosia"
+        },
+        {
+            "1": 133,
+            "AD": "CY",
+            "Europe/Andorra": "Asia/Famagusta"
+        },
+        {
+            "1": 134,
+            "AD": "CZ",
+            "Europe/Andorra": "Europe/Prague"
+        },
+        {
+            "1": 135,
+            "AD": "DE",
+            "Europe/Andorra": "Europe/Berlin"
+        },
+        {
+            "1": 136,
+            "AD": "DE",
+            "Europe/Andorra": "Europe/Busingen"
+        },
+        {
+            "1": 137,
+            "AD": "DJ",
+            "Europe/Andorra": "Africa/Djibouti"
+        },
+        {
+            "1": 138,
+            "AD": "DK",
+            "Europe/Andorra": "Europe/Copenhagen"
+        },
+        {
+            "1": 139,
+            "AD": "DM",
+            "Europe/Andorra": "America/Dominica"
+        },
+        {
+            "1": 140,
+            "AD": "DO",
+            "Europe/Andorra": "America/Santo_Domingo"
+        },
+        {
+            "1": 141,
+            "AD": "DZ",
+            "Europe/Andorra": "Africa/Algiers"
+        },
+        {
+            "1": 142,
+            "AD": "EC",
+            "Europe/Andorra": "America/Guayaquil"
+        },
+        {
+            "1": 143,
+            "AD": "EC",
+            "Europe/Andorra": "Pacific/Galapagos"
+        },
+        {
+            "1": 144,
+            "AD": "EE",
+            "Europe/Andorra": "Europe/Tallinn"
+        },
+        {
+            "1": 145,
+            "AD": "EG",
+            "Europe/Andorra": "Africa/Cairo"
+        },
+        {
+            "1": 146,
+            "AD": "EH",
+            "Europe/Andorra": "Africa/El_Aaiun"
+        },
+        {
+            "1": 147,
+            "AD": "ER",
+            "Europe/Andorra": "Africa/Asmara"
+        },
+        {
+            "1": 148,
+            "AD": "ES",
+            "Europe/Andorra": "Europe/Madrid"
+        },
+        {
+            "1": 149,
+            "AD": "ES",
+            "Europe/Andorra": "Africa/Ceuta"
+        },
+        {
+            "1": 150,
+            "AD": "ES",
+            "Europe/Andorra": "Atlantic/Canary"
+        },
+        {
+            "1": 151,
+            "AD": "ET",
+            "Europe/Andorra": "Africa/Addis_Ababa"
+        },
+        {
+            "1": 152,
+            "AD": "FI",
+            "Europe/Andorra": "Europe/Helsinki"
+        },
+        {
+            "1": 153,
+            "AD": "FJ",
+            "Europe/Andorra": "Pacific/Fiji"
+        },
+        {
+            "1": 154,
+            "AD": "FK",
+            "Europe/Andorra": "Atlantic/Stanley"
+        },
+        {
+            "1": 155,
+            "AD": "FM",
+            "Europe/Andorra": "Pacific/Chuuk"
+        },
+        {
+            "1": 156,
+            "AD": "FM",
+            "Europe/Andorra": "Pacific/Pohnpei"
+        },
+        {
+            "1": 157,
+            "AD": "FM",
+            "Europe/Andorra": "Pacific/Kosrae"
+        },
+        {
+            "1": 158,
+            "AD": "FO",
+            "Europe/Andorra": "Atlantic/Faroe"
+        },
+        {
+            "1": 159,
+            "AD": "FR",
+            "Europe/Andorra": "Europe/Paris"
+        },
+        {
+            "1": 160,
+            "AD": "GA",
+            "Europe/Andorra": "Africa/Libreville"
+        },
+        {
+            "1": 161,
+            "AD": "GB",
+            "Europe/Andorra": "Europe/London"
+        },
+        {
+            "1": 162,
+            "AD": "GD",
+            "Europe/Andorra": "America/Grenada"
+        },
+        {
+            "1": 163,
+            "AD": "GE",
+            "Europe/Andorra": "Asia/Tbilisi"
+        },
+        {
+            "1": 164,
+            "AD": "GF",
+            "Europe/Andorra": "America/Cayenne"
+        },
+        {
+            "1": 165,
+            "AD": "GG",
+            "Europe/Andorra": "Europe/Guernsey"
+        },
+        {
+            "1": 166,
+            "AD": "GH",
+            "Europe/Andorra": "Africa/Accra"
+        },
+        {
+            "1": 167,
+            "AD": "GI",
+            "Europe/Andorra": "Europe/Gibraltar"
+        },
+        {
+            "1": 168,
+            "AD": "GL",
+            "Europe/Andorra": "America/Godthab"
+        },
+        {
+            "1": 169,
+            "AD": "GL",
+            "Europe/Andorra": "America/Danmarkshavn"
+        },
+        {
+            "1": 170,
+            "AD": "GL",
+            "Europe/Andorra": "America/Scoresbysund"
+        },
+        {
+            "1": 171,
+            "AD": "GL",
+            "Europe/Andorra": "America/Thule"
+        },
+        {
+            "1": 172,
+            "AD": "GM",
+            "Europe/Andorra": "Africa/Banjul"
+        },
+        {
+            "1": 173,
+            "AD": "GN",
+            "Europe/Andorra": "Africa/Conakry"
+        },
+        {
+            "1": 174,
+            "AD": "GP",
+            "Europe/Andorra": "America/Guadeloupe"
+        },
+        {
+            "1": 175,
+            "AD": "GQ",
+            "Europe/Andorra": "Africa/Malabo"
+        },
+        {
+            "1": 176,
+            "AD": "GR",
+            "Europe/Andorra": "Europe/Athens"
+        },
+        {
+            "1": 177,
+            "AD": "GS",
+            "Europe/Andorra": "Atlantic/South_Georgia"
+        },
+        {
+            "1": 178,
+            "AD": "GT",
+            "Europe/Andorra": "America/Guatemala"
+        },
+        {
+            "1": 179,
+            "AD": "GU",
+            "Europe/Andorra": "Pacific/Guam"
+        },
+        {
+            "1": 180,
+            "AD": "GW",
+            "Europe/Andorra": "Africa/Bissau"
+        },
+        {
+            "1": 181,
+            "AD": "GY",
+            "Europe/Andorra": "America/Guyana"
+        },
+        {
+            "1": 182,
+            "AD": "HK",
+            "Europe/Andorra": "Asia/Hong_Kong"
+        },
+        {
+            "1": 183,
+            "AD": "HN",
+            "Europe/Andorra": "America/Tegucigalpa"
+        },
+        {
+            "1": 184,
+            "AD": "HR",
+            "Europe/Andorra": "Europe/Zagreb"
+        },
+        {
+            "1": 185,
+            "AD": "HT",
+            "Europe/Andorra": "America/Port-au-Prince"
+        },
+        {
+            "1": 186,
+            "AD": "HU",
+            "Europe/Andorra": "Europe/Budapest"
+        },
+        {
+            "1": 187,
+            "AD": "ID",
+            "Europe/Andorra": "Asia/Jakarta"
+        },
+        {
+            "1": 188,
+            "AD": "ID",
+            "Europe/Andorra": "Asia/Pontianak"
+        },
+        {
+            "1": 189,
+            "AD": "ID",
+            "Europe/Andorra": "Asia/Makassar"
+        },
+        {
+            "1": 190,
+            "AD": "ID",
+            "Europe/Andorra": "Asia/Jayapura"
+        },
+        {
+            "1": 191,
+            "AD": "IE",
+            "Europe/Andorra": "Europe/Dublin"
+        },
+        {
+            "1": 192,
+            "AD": "IL",
+            "Europe/Andorra": "Asia/Jerusalem"
+        },
+        {
+            "1": 193,
+            "AD": "IM",
+            "Europe/Andorra": "Europe/Isle_of_Man"
+        },
+        {
+            "1": 194,
+            "AD": "IN",
+            "Europe/Andorra": "Asia/Kolkata"
+        },
+        {
+            "1": 195,
+            "AD": "IO",
+            "Europe/Andorra": "Indian/Chagos"
+        },
+        {
+            "1": 196,
+            "AD": "IQ",
+            "Europe/Andorra": "Asia/Baghdad"
+        },
+        {
+            "1": 197,
+            "AD": "IR",
+            "Europe/Andorra": "Asia/Tehran"
+        },
+        {
+            "1": 198,
+            "AD": "IS",
+            "Europe/Andorra": "Atlantic/Reykjavik"
+        },
+        {
+            "1": 199,
+            "AD": "IT",
+            "Europe/Andorra": "Europe/Rome"
+        },
+        {
+            "1": 200,
+            "AD": "JE",
+            "Europe/Andorra": "Europe/Jersey"
+        },
+        {
+            "1": 201,
+            "AD": "JM",
+            "Europe/Andorra": "America/Jamaica"
+        },
+        {
+            "1": 202,
+            "AD": "JO",
+            "Europe/Andorra": "Asia/Amman"
+        },
+        {
+            "1": 203,
+            "AD": "JP",
+            "Europe/Andorra": "Asia/Tokyo"
+        },
+        {
+            "1": 204,
+            "AD": "KE",
+            "Europe/Andorra": "Africa/Nairobi"
+        },
+        {
+            "1": 205,
+            "AD": "KG",
+            "Europe/Andorra": "Asia/Bishkek"
+        },
+        {
+            "1": 206,
+            "AD": "KH",
+            "Europe/Andorra": "Asia/Phnom_Penh"
+        },
+        {
+            "1": 207,
+            "AD": "KI",
+            "Europe/Andorra": "Pacific/Tarawa"
+        },
+        {
+            "1": 208,
+            "AD": "KI",
+            "Europe/Andorra": "Pacific/Enderbury"
+        },
+        {
+            "1": 209,
+            "AD": "KI",
+            "Europe/Andorra": "Pacific/Kiritimati"
+        },
+        {
+            "1": 210,
+            "AD": "KM",
+            "Europe/Andorra": "Indian/Comoro"
+        },
+        {
+            "1": 211,
+            "AD": "KN",
+            "Europe/Andorra": "America/St_Kitts"
+        },
+        {
+            "1": 212,
+            "AD": "KP",
+            "Europe/Andorra": "Asia/Pyongyang"
+        },
+        {
+            "1": 213,
+            "AD": "KR",
+            "Europe/Andorra": "Asia/Seoul"
+        },
+        {
+            "1": 214,
+            "AD": "KW",
+            "Europe/Andorra": "Asia/Kuwait"
+        },
+        {
+            "1": 215,
+            "AD": "KY",
+            "Europe/Andorra": "America/Cayman"
+        },
+        {
+            "1": 216,
+            "AD": "KZ",
+            "Europe/Andorra": "Asia/Almaty"
+        },
+        {
+            "1": 217,
+            "AD": "KZ",
+            "Europe/Andorra": "Asia/Qyzylorda"
+        },
+        {
+            "1": 218,
+            "AD": "KZ",
+            "Europe/Andorra": "Asia/Qostanay"
+        },
+        {
+            "1": 219,
+            "AD": "KZ",
+            "Europe/Andorra": "Asia/Aqtobe"
+        },
+        {
+            "1": 220,
+            "AD": "KZ",
+            "Europe/Andorra": "Asia/Aqtau"
+        },
+        {
+            "1": 221,
+            "AD": "KZ",
+            "Europe/Andorra": "Asia/Atyrau"
+        },
+        {
+            "1": 222,
+            "AD": "KZ",
+            "Europe/Andorra": "Asia/Oral"
+        },
+        {
+            "1": 223,
+            "AD": "LA",
+            "Europe/Andorra": "Asia/Vientiane"
+        },
+        {
+            "1": 224,
+            "AD": "LB",
+            "Europe/Andorra": "Asia/Beirut"
+        },
+        {
+            "1": 225,
+            "AD": "LC",
+            "Europe/Andorra": "America/St_Lucia"
+        },
+        {
+            "1": 226,
+            "AD": "LI",
+            "Europe/Andorra": "Europe/Vaduz"
+        },
+        {
+            "1": 227,
+            "AD": "LK",
+            "Europe/Andorra": "Asia/Colombo"
+        },
+        {
+            "1": 228,
+            "AD": "LR",
+            "Europe/Andorra": "Africa/Monrovia"
+        },
+        {
+            "1": 229,
+            "AD": "LS",
+            "Europe/Andorra": "Africa/Maseru"
+        },
+        {
+            "1": 230,
+            "AD": "LT",
+            "Europe/Andorra": "Europe/Vilnius"
+        },
+        {
+            "1": 231,
+            "AD": "LU",
+            "Europe/Andorra": "Europe/Luxembourg"
+        },
+        {
+            "1": 232,
+            "AD": "LV",
+            "Europe/Andorra": "Europe/Riga"
+        },
+        {
+            "1": 233,
+            "AD": "LY",
+            "Europe/Andorra": "Africa/Tripoli"
+        },
+        {
+            "1": 234,
+            "AD": "MA",
+            "Europe/Andorra": "Africa/Casablanca"
+        },
+        {
+            "1": 235,
+            "AD": "MC",
+            "Europe/Andorra": "Europe/Monaco"
+        },
+        {
+            "1": 236,
+            "AD": "MD",
+            "Europe/Andorra": "Europe/Chisinau"
+        },
+        {
+            "1": 237,
+            "AD": "ME",
+            "Europe/Andorra": "Europe/Podgorica"
+        },
+        {
+            "1": 238,
+            "AD": "MF",
+            "Europe/Andorra": "America/Marigot"
+        },
+        {
+            "1": 239,
+            "AD": "MG",
+            "Europe/Andorra": "Indian/Antananarivo"
+        },
+        {
+            "1": 240,
+            "AD": "MH",
+            "Europe/Andorra": "Pacific/Majuro"
+        },
+        {
+            "1": 241,
+            "AD": "MH",
+            "Europe/Andorra": "Pacific/Kwajalein"
+        },
+        {
+            "1": 242,
+            "AD": "MK",
+            "Europe/Andorra": "Europe/Skopje"
+        },
+        {
+            "1": 243,
+            "AD": "ML",
+            "Europe/Andorra": "Africa/Bamako"
+        },
+        {
+            "1": 244,
+            "AD": "MM",
+            "Europe/Andorra": "Asia/Yangon"
+        },
+        {
+            "1": 245,
+            "AD": "MN",
+            "Europe/Andorra": "Asia/Ulaanbaatar"
+        },
+        {
+            "1": 246,
+            "AD": "MN",
+            "Europe/Andorra": "Asia/Hovd"
+        },
+        {
+            "1": 247,
+            "AD": "MN",
+            "Europe/Andorra": "Asia/Choibalsan"
+        },
+        {
+            "1": 248,
+            "AD": "MO",
+            "Europe/Andorra": "Asia/Macau"
+        },
+        {
+            "1": 249,
+            "AD": "MP",
+            "Europe/Andorra": "Pacific/Saipan"
+        },
+        {
+            "1": 250,
+            "AD": "MQ",
+            "Europe/Andorra": "America/Martinique"
+        },
+        {
+            "1": 251,
+            "AD": "MR",
+            "Europe/Andorra": "Africa/Nouakchott"
+        },
+        {
+            "1": 252,
+            "AD": "MS",
+            "Europe/Andorra": "America/Montserrat"
+        },
+        {
+            "1": 253,
+            "AD": "MT",
+            "Europe/Andorra": "Europe/Malta"
+        },
+        {
+            "1": 254,
+            "AD": "MU",
+            "Europe/Andorra": "Indian/Mauritius"
+        },
+        {
+            "1": 255,
+            "AD": "MV",
+            "Europe/Andorra": "Indian/Maldives"
+        },
+        {
+            "1": 256,
+            "AD": "MW",
+            "Europe/Andorra": "Africa/Blantyre"
+        },
+        {
+            "1": 257,
+            "AD": "MX",
+            "Europe/Andorra": "America/Mexico_City"
+        },
+        {
+            "1": 258,
+            "AD": "MX",
+            "Europe/Andorra": "America/Cancun"
+        },
+        {
+            "1": 259,
+            "AD": "MX",
+            "Europe/Andorra": "America/Merida"
+        },
+        {
+            "1": 260,
+            "AD": "MX",
+            "Europe/Andorra": "America/Monterrey"
+        },
+        {
+            "1": 261,
+            "AD": "MX",
+            "Europe/Andorra": "America/Matamoros"
+        },
+        {
+            "1": 262,
+            "AD": "MX",
+            "Europe/Andorra": "America/Mazatlan"
+        },
+        {
+            "1": 263,
+            "AD": "MX",
+            "Europe/Andorra": "America/Chihuahua"
+        },
+        {
+            "1": 264,
+            "AD": "MX",
+            "Europe/Andorra": "America/Ojinaga"
+        },
+        {
+            "1": 265,
+            "AD": "MX",
+            "Europe/Andorra": "America/Hermosillo"
+        },
+        {
+            "1": 266,
+            "AD": "MX",
+            "Europe/Andorra": "America/Tijuana"
+        },
+        {
+            "1": 267,
+            "AD": "MX",
+            "Europe/Andorra": "America/Bahia_Banderas"
+        },
+        {
+            "1": 268,
+            "AD": "MY",
+            "Europe/Andorra": "Asia/Kuala_Lumpur"
+        },
+        {
+            "1": 269,
+            "AD": "MY",
+            "Europe/Andorra": "Asia/Kuching"
+        },
+        {
+            "1": 270,
+            "AD": "MZ",
+            "Europe/Andorra": "Africa/Maputo"
+        },
+        {
+            "1": 271,
+            "AD": "NA",
+            "Europe/Andorra": "Africa/Windhoek"
+        },
+        {
+            "1": 272,
+            "AD": "NC",
+            "Europe/Andorra": "Pacific/Noumea"
+        },
+        {
+            "1": 273,
+            "AD": "NE",
+            "Europe/Andorra": "Africa/Niamey"
+        },
+        {
+            "1": 274,
+            "AD": "NF",
+            "Europe/Andorra": "Pacific/Norfolk"
+        },
+        {
+            "1": 275,
+            "AD": "NG",
+            "Europe/Andorra": "Africa/Lagos"
+        },
+        {
+            "1": 276,
+            "AD": "NI",
+            "Europe/Andorra": "America/Managua"
+        },
+        {
+            "1": 277,
+            "AD": "NL",
+            "Europe/Andorra": "Europe/Amsterdam"
+        },
+        {
+            "1": 278,
+            "AD": "NO",
+            "Europe/Andorra": "Europe/Oslo"
+        },
+        {
+            "1": 279,
+            "AD": "NP",
+            "Europe/Andorra": "Asia/Kathmandu"
+        },
+        {
+            "1": 280,
+            "AD": "NR",
+            "Europe/Andorra": "Pacific/Nauru"
+        },
+        {
+            "1": 281,
+            "AD": "NU",
+            "Europe/Andorra": "Pacific/Niue"
+        },
+        {
+            "1": 282,
+            "AD": "NZ",
+            "Europe/Andorra": "Pacific/Auckland"
+        },
+        {
+            "1": 283,
+            "AD": "NZ",
+            "Europe/Andorra": "Pacific/Chatham"
+        },
+        {
+            "1": 284,
+            "AD": "OM",
+            "Europe/Andorra": "Asia/Muscat"
+        },
+        {
+            "1": 285,
+            "AD": "PA",
+            "Europe/Andorra": "America/Panama"
+        },
+        {
+            "1": 286,
+            "AD": "PE",
+            "Europe/Andorra": "America/Lima"
+        },
+        {
+            "1": 287,
+            "AD": "PF",
+            "Europe/Andorra": "Pacific/Tahiti"
+        },
+        {
+            "1": 288,
+            "AD": "PF",
+            "Europe/Andorra": "Pacific/Marquesas"
+        },
+        {
+            "1": 289,
+            "AD": "PF",
+            "Europe/Andorra": "Pacific/Gambier"
+        },
+        {
+            "1": 290,
+            "AD": "PG",
+            "Europe/Andorra": "Pacific/Port_Moresby"
+        },
+        {
+            "1": 291,
+            "AD": "PG",
+            "Europe/Andorra": "Pacific/Bougainville"
+        },
+        {
+            "1": 292,
+            "AD": "PH",
+            "Europe/Andorra": "Asia/Manila"
+        },
+        {
+            "1": 293,
+            "AD": "PK",
+            "Europe/Andorra": "Asia/Karachi"
+        },
+        {
+            "1": 294,
+            "AD": "PL",
+            "Europe/Andorra": "Europe/Warsaw"
+        },
+        {
+            "1": 295,
+            "AD": "PM",
+            "Europe/Andorra": "America/Miquelon"
+        },
+        {
+            "1": 296,
+            "AD": "PN",
+            "Europe/Andorra": "Pacific/Pitcairn"
+        },
+        {
+            "1": 297,
+            "AD": "PR",
+            "Europe/Andorra": "America/Puerto_Rico"
+        },
+        {
+            "1": 298,
+            "AD": "PS",
+            "Europe/Andorra": "Asia/Gaza"
+        },
+        {
+            "1": 299,
+            "AD": "PS",
+            "Europe/Andorra": "Asia/Hebron"
+        },
+        {
+            "1": 300,
+            "AD": "PT",
+            "Europe/Andorra": "Europe/Lisbon"
+        },
+        {
+            "1": 301,
+            "AD": "PT",
+            "Europe/Andorra": "Atlantic/Madeira"
+        },
+        {
+            "1": 302,
+            "AD": "PT",
+            "Europe/Andorra": "Atlantic/Azores"
+        },
+        {
+            "1": 303,
+            "AD": "PW",
+            "Europe/Andorra": "Pacific/Palau"
+        },
+        {
+            "1": 304,
+            "AD": "PY",
+            "Europe/Andorra": "America/Asuncion"
+        },
+        {
+            "1": 305,
+            "AD": "QA",
+            "Europe/Andorra": "Asia/Qatar"
+        },
+        {
+            "1": 306,
+            "AD": "RE",
+            "Europe/Andorra": "Indian/Reunion"
+        },
+        {
+            "1": 307,
+            "AD": "RO",
+            "Europe/Andorra": "Europe/Bucharest"
+        },
+        {
+            "1": 308,
+            "AD": "RS",
+            "Europe/Andorra": "Europe/Belgrade"
+        },
+        {
+            "1": 309,
+            "AD": "RU",
+            "Europe/Andorra": "Europe/Kaliningrad"
+        },
+        {
+            "1": 310,
+            "AD": "RU",
+            "Europe/Andorra": "Europe/Moscow"
+        },
+        {
+            "1": 311,
+            "AD": "UA",
+            "Europe/Andorra": "Europe/Simferopol"
+        },
+        {
+            "1": 312,
+            "AD": "RU",
+            "Europe/Andorra": "Europe/Kirov"
+        },
+        {
+            "1": 313,
+            "AD": "RU",
+            "Europe/Andorra": "Europe/Astrakhan"
+        },
+        {
+            "1": 314,
+            "AD": "RU",
+            "Europe/Andorra": "Europe/Volgograd"
+        },
+        {
+            "1": 315,
+            "AD": "RU",
+            "Europe/Andorra": "Europe/Saratov"
+        },
+        {
+            "1": 316,
+            "AD": "RU",
+            "Europe/Andorra": "Europe/Ulyanovsk"
+        },
+        {
+            "1": 317,
+            "AD": "RU",
+            "Europe/Andorra": "Europe/Samara"
+        },
+        {
+            "1": 318,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Yekaterinburg"
+        },
+        {
+            "1": 319,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Omsk"
+        },
+        {
+            "1": 320,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Novosibirsk"
+        },
+        {
+            "1": 321,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Barnaul"
+        },
+        {
+            "1": 322,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Tomsk"
+        },
+        {
+            "1": 323,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Novokuznetsk"
+        },
+        {
+            "1": 324,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Krasnoyarsk"
+        },
+        {
+            "1": 325,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Irkutsk"
+        },
+        {
+            "1": 326,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Chita"
+        },
+        {
+            "1": 327,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Yakutsk"
+        },
+        {
+            "1": 328,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Khandyga"
+        },
+        {
+            "1": 329,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Vladivostok"
+        },
+        {
+            "1": 330,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Ust-Nera"
+        },
+        {
+            "1": 331,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Magadan"
+        },
+        {
+            "1": 332,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Sakhalin"
+        },
+        {
+            "1": 333,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Srednekolymsk"
+        },
+        {
+            "1": 334,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Kamchatka"
+        },
+        {
+            "1": 335,
+            "AD": "RU",
+            "Europe/Andorra": "Asia/Anadyr"
+        },
+        {
+            "1": 336,
+            "AD": "RW",
+            "Europe/Andorra": "Africa/Kigali"
+        },
+        {
+            "1": 337,
+            "AD": "SA",
+            "Europe/Andorra": "Asia/Riyadh"
+        },
+        {
+            "1": 338,
+            "AD": "SB",
+            "Europe/Andorra": "Pacific/Guadalcanal"
+        },
+        {
+            "1": 339,
+            "AD": "SC",
+            "Europe/Andorra": "Indian/Mahe"
+        },
+        {
+            "1": 340,
+            "AD": "SD",
+            "Europe/Andorra": "Africa/Khartoum"
+        },
+        {
+            "1": 341,
+            "AD": "SE",
+            "Europe/Andorra": "Europe/Stockholm"
+        },
+        {
+            "1": 342,
+            "AD": "SG",
+            "Europe/Andorra": "Asia/Singapore"
+        },
+        {
+            "1": 343,
+            "AD": "SH",
+            "Europe/Andorra": "Atlantic/St_Helena"
+        },
+        {
+            "1": 344,
+            "AD": "SI",
+            "Europe/Andorra": "Europe/Ljubljana"
+        },
+        {
+            "1": 345,
+            "AD": "SJ",
+            "Europe/Andorra": "Arctic/Longyearbyen"
+        },
+        {
+            "1": 346,
+            "AD": "SK",
+            "Europe/Andorra": "Europe/Bratislava"
+        },
+        {
+            "1": 347,
+            "AD": "SL",
+            "Europe/Andorra": "Africa/Freetown"
+        },
+        {
+            "1": 348,
+            "AD": "SM",
+            "Europe/Andorra": "Europe/San_Marino"
+        },
+        {
+            "1": 349,
+            "AD": "SN",
+            "Europe/Andorra": "Africa/Dakar"
+        },
+        {
+            "1": 350,
+            "AD": "SO",
+            "Europe/Andorra": "Africa/Mogadishu"
+        },
+        {
+            "1": 351,
+            "AD": "SR",
+            "Europe/Andorra": "America/Paramaribo"
+        },
+        {
+            "1": 352,
+            "AD": "SS",
+            "Europe/Andorra": "Africa/Juba"
+        },
+        {
+            "1": 353,
+            "AD": "ST",
+            "Europe/Andorra": "Africa/Sao_Tome"
+        },
+        {
+            "1": 354,
+            "AD": "SV",
+            "Europe/Andorra": "America/El_Salvador"
+        },
+        {
+            "1": 355,
+            "AD": "SX",
+            "Europe/Andorra": "America/Lower_Princes"
+        },
+        {
+            "1": 356,
+            "AD": "SY",
+            "Europe/Andorra": "Asia/Damascus"
+        },
+        {
+            "1": 357,
+            "AD": "SZ",
+            "Europe/Andorra": "Africa/Mbabane"
+        },
+        {
+            "1": 358,
+            "AD": "TC",
+            "Europe/Andorra": "America/Grand_Turk"
+        },
+        {
+            "1": 359,
+            "AD": "TD",
+            "Europe/Andorra": "Africa/Ndjamena"
+        },
+        {
+            "1": 360,
+            "AD": "TF",
+            "Europe/Andorra": "Indian/Kerguelen"
+        },
+        {
+            "1": 361,
+            "AD": "TG",
+            "Europe/Andorra": "Africa/Lome"
+        },
+        {
+            "1": 362,
+            "AD": "TH",
+            "Europe/Andorra": "Asia/Bangkok"
+        },
+        {
+            "1": 363,
+            "AD": "TJ",
+            "Europe/Andorra": "Asia/Dushanbe"
+        },
+        {
+            "1": 364,
+            "AD": "TK",
+            "Europe/Andorra": "Pacific/Fakaofo"
+        },
+        {
+            "1": 365,
+            "AD": "TL",
+            "Europe/Andorra": "Asia/Dili"
+        },
+        {
+            "1": 366,
+            "AD": "TM",
+            "Europe/Andorra": "Asia/Ashgabat"
+        },
+        {
+            "1": 367,
+            "AD": "TN",
+            "Europe/Andorra": "Africa/Tunis"
+        },
+        {
+            "1": 368,
+            "AD": "TO",
+            "Europe/Andorra": "Pacific/Tongatapu"
+        },
+        {
+            "1": 369,
+            "AD": "TR",
+            "Europe/Andorra": "Europe/Istanbul"
+        },
+        {
+            "1": 370,
+            "AD": "TT",
+            "Europe/Andorra": "America/Port_of_Spain"
+        },
+        {
+            "1": 371,
+            "AD": "TV",
+            "Europe/Andorra": "Pacific/Funafuti"
+        },
+        {
+            "1": 372,
+            "AD": "TW",
+            "Europe/Andorra": "Asia/Taipei"
+        },
+        {
+            "1": 373,
+            "AD": "TZ",
+            "Europe/Andorra": "Africa/Dar_es_Salaam"
+        },
+        {
+            "1": 374,
+            "AD": "UA",
+            "Europe/Andorra": "Europe/Kiev"
+        },
+        {
+            "1": 375,
+            "AD": "UA",
+            "Europe/Andorra": "Europe/Uzhgorod"
+        },
+        {
+            "1": 376,
+            "AD": "UA",
+            "Europe/Andorra": "Europe/Zaporozhye"
+        },
+        {
+            "1": 377,
+            "AD": "UG",
+            "Europe/Andorra": "Africa/Kampala"
+        },
+        {
+            "1": 378,
+            "AD": "UM",
+            "Europe/Andorra": "Pacific/Midway"
+        },
+        {
+            "1": 379,
+            "AD": "UM",
+            "Europe/Andorra": "Pacific/Wake"
+        },
+        {
+            "1": 380,
+            "AD": "US",
+            "Europe/Andorra": "America/New_York"
+        },
+        {
+            "1": 381,
+            "AD": "US",
+            "Europe/Andorra": "America/Detroit"
+        },
+        {
+            "1": 382,
+            "AD": "US",
+            "Europe/Andorra": "America/Kentucky/Louisville"
+        },
+        {
+            "1": 383,
+            "AD": "US",
+            "Europe/Andorra": "America/Kentucky/Monticello"
+        },
+        {
+            "1": 384,
+            "AD": "US",
+            "Europe/Andorra": "America/Indiana/Indianapolis"
+        },
+        {
+            "1": 385,
+            "AD": "US",
+            "Europe/Andorra": "America/Indiana/Vincennes"
+        },
+        {
+            "1": 386,
+            "AD": "US",
+            "Europe/Andorra": "America/Indiana/Winamac"
+        },
+        {
+            "1": 387,
+            "AD": "US",
+            "Europe/Andorra": "America/Indiana/Marengo"
+        },
+        {
+            "1": 388,
+            "AD": "US",
+            "Europe/Andorra": "America/Indiana/Petersburg"
+        },
+        {
+            "1": 389,
+            "AD": "US",
+            "Europe/Andorra": "America/Indiana/Vevay"
+        },
+        {
+            "1": 390,
+            "AD": "US",
+            "Europe/Andorra": "America/Chicago"
+        },
+        {
+            "1": 391,
+            "AD": "US",
+            "Europe/Andorra": "America/Indiana/Tell_City"
+        },
+        {
+            "1": 392,
+            "AD": "US",
+            "Europe/Andorra": "America/Indiana/Knox"
+        },
+        {
+            "1": 393,
+            "AD": "US",
+            "Europe/Andorra": "America/Menominee"
+        },
+        {
+            "1": 394,
+            "AD": "US",
+            "Europe/Andorra": "America/North_Dakota/Center"
+        },
+        {
+            "1": 395,
+            "AD": "US",
+            "Europe/Andorra": "America/North_Dakota/New_Salem"
+        },
+        {
+            "1": 396,
+            "AD": "US",
+            "Europe/Andorra": "America/North_Dakota/Beulah"
+        },
+        {
+            "1": 397,
+            "AD": "US",
+            "Europe/Andorra": "America/Denver"
+        },
+        {
+            "1": 398,
+            "AD": "US",
+            "Europe/Andorra": "America/Boise"
+        },
+        {
+            "1": 399,
+            "AD": "US",
+            "Europe/Andorra": "America/Phoenix"
+        },
+        {
+            "1": 400,
+            "AD": "US",
+            "Europe/Andorra": "America/Los_Angeles"
+        },
+        {
+            "1": 401,
+            "AD": "US",
+            "Europe/Andorra": "America/Anchorage"
+        },
+        {
+            "1": 402,
+            "AD": "US",
+            "Europe/Andorra": "America/Juneau"
+        },
+        {
+            "1": 403,
+            "AD": "US",
+            "Europe/Andorra": "America/Sitka"
+        },
+        {
+            "1": 404,
+            "AD": "US",
+            "Europe/Andorra": "America/Metlakatla"
+        },
+        {
+            "1": 405,
+            "AD": "US",
+            "Europe/Andorra": "America/Yakutat"
+        },
+        {
+            "1": 406,
+            "AD": "US",
+            "Europe/Andorra": "America/Nome"
+        },
+        {
+            "1": 407,
+            "AD": "US",
+            "Europe/Andorra": "America/Adak"
+        },
+        {
+            "1": 408,
+            "AD": "US",
+            "Europe/Andorra": "Pacific/Honolulu"
+        },
+        {
+            "1": 409,
+            "AD": "UY",
+            "Europe/Andorra": "America/Montevideo"
+        },
+        {
+            "1": 410,
+            "AD": "UZ",
+            "Europe/Andorra": "Asia/Samarkand"
+        },
+        {
+            "1": 411,
+            "AD": "UZ",
+            "Europe/Andorra": "Asia/Tashkent"
+        },
+        {
+            "1": 412,
+            "AD": "VA",
+            "Europe/Andorra": "Europe/Vatican"
+        },
+        {
+            "1": 413,
+            "AD": "VC",
+            "Europe/Andorra": "America/St_Vincent"
+        },
+        {
+            "1": 414,
+            "AD": "VE",
+            "Europe/Andorra": "America/Caracas"
+        },
+        {
+            "1": 415,
+            "AD": "VG",
+            "Europe/Andorra": "America/Tortola"
+        },
+        {
+            "1": 416,
+            "AD": "VI",
+            "Europe/Andorra": "America/St_Thomas"
+        },
+        {
+            "1": 417,
+            "AD": "VN",
+            "Europe/Andorra": "Asia/Ho_Chi_Minh"
+        },
+        {
+            "1": 418,
+            "AD": "VU",
+            "Europe/Andorra": "Pacific/Efate"
+        },
+        {
+            "1": 419,
+            "AD": "WF",
+            "Europe/Andorra": "Pacific/Wallis"
+        },
+        {
+            "1": 420,
+            "AD": "WS",
+            "Europe/Andorra": "Pacific/Apia"
+        },
+        {
+            "1": 421,
+            "AD": "YE",
+            "Europe/Andorra": "Asia/Aden"
+        },
+        {
+            "1": 422,
+            "AD": "YT",
+            "Europe/Andorra": "Indian/Mayotte"
+        },
+        {
+            "1": 423,
+            "AD": "ZA",
+            "Europe/Andorra": "Africa/Johannesburg"
+        },
+        {
+            "1": 424,
+            "AD": "ZM",
+            "Europe/Andorra": "Africa/Lusaka"
+        },
+        {
+            "1": 425,
+            "AD": "ZW",
+            "Europe/Andorra": "Africa/Harare"
+        }
+    ]
+}

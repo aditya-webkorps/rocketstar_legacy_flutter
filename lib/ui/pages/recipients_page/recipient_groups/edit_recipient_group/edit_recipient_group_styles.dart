@@ -1,0 +1,14 @@
+const double headerPaddingHorizontal = 10.0;
+const double headerMarginVertical = 20.0;
+const double tileIconWidth = 30.0;
+const double updateButtonBorderRadius = 50.0;
+const double updateButtonPadding = 10.0;
+const double dropdownUnderlineHeight = 1.0;
+const double dropdownVerticalMargin = 14.0;
+const double tagsSectionMarginVertical = 5.0;
+const double actionChipPaddingHorizontal = 7.0;
+const double actionBUttonBorderRadius = 50.0;
+const double actionButtonRemoveIconPaddingLeft = 7.0;
+const double tagsSpacing = 5.0;
+const double tagsSectionMaxHeight = 0.5;
+const int tagActionButtonMaxLine = 1;
